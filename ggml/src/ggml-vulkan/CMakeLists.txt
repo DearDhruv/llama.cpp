@@ -66,6 +66,7 @@ if (Vulkan_FOUND)
                              ggml-vulkan-push-constants.h
                              ggml-vulkan-common.h
                              ggml-vulkan-buffers.cpp
+                             ggml-vulkan-comm.cpp
                              ggml-vulkan-debug.cpp
                             )
     find_path(VULKAN_HPP_INCLUDE_DIR NAMES vulkan/vulkan.hpp PATHS "/opt/homebrew/include" "/usr/local/include" NO_CMAKE_FIND_ROOT_PATH)
